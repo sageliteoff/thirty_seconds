@@ -1,75 +1,73 @@
-# Nuxt Minimal Starter
+# 30 Seconds Game Cards
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+A Nuxt application for generating 30 Seconds game cards.
+
+## Tech Stack
+
+- [Nuxt 4](https://nuxt.com/) - Vue.js framework
+- [Tailwind CSS](https://tailwindcss.com/) - Utility-first CSS framework
+- [shadcn-vue](https://www.shadcn-vue.com/) - Re-usable UI components
+
+## Project Structure
+
+```
+thirty_seconds/
+├── app/
+│   ├── assets/css/          # Tailwind CSS styles
+│   ├── components/          # Vue components
+│   │   └── ui/              # shadcn-vue UI components
+│   ├── composables/         # Vue composables
+│   ├── core/                # Core business logic
+│   │   ├── repositories/    # Data fetching layer
+│   │   ├── services/        # Business logic layer
+│   │   └── types/           # TypeScript types
+│   ├── lib/                 # Utility functions
+│   └── pages/               # Nuxt pages
+├── public/                  # Static assets
+├── nuxt.config.ts           # Nuxt configuration
+└── components.json          # shadcn-vue configuration
+```
+
+## Data Source
+
+The words are loaded from a Google Spreadsheet:
+📊 [30 Seconds Words Spreadsheet](https://docs.google.com/spreadsheets/d/1fHdvYTKEaCtH967ycOGHxCo3dvhzl45F3SQrUbl1U50/edit)
 
 ## Setup
 
-Make sure to install dependencies:
+1. Clone the repository:
 
 ```bash
-# npm
+git clone git@github.com:sageliteoff/thirty_seconds.git
+cd thirty_seconds
+```
+
+2. Install dependencies:
+
+```bash
 npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
-## Development Server
-
-Start the development server on `http://localhost:3000`:
+3. Start the development server:
 
 ```bash
-# npm
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
+
+The application will be available at `http://localhost:3000`.
 
 ## Production
 
 Build the application for production:
 
 ```bash
-# npm
 npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
 ```
 
-Locally preview production build:
+Preview the production build:
 
 ```bash
-# npm
 npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+Check out the [Nuxt deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
